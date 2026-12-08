@@ -1,0 +1,176 @@
+/* ---------- General page ---------- */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #eef2f7, #dfe9f3); /* soft blue-grey background */
+  margin: 0;
+  color: #2d3436;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* ---------- Header ---------- */
+.header {
+  background: linear-gradient(135deg, #667eea, #764ba2); /* purple gradient */
+  color: white;
+  padding: 10px 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(102, 126, 234, 0.4); /* soft glow under the header */
+}
+
+/* ---------- Search bar ---------- */
+.search-bar {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.search-bar input,
+.search-bar select {
+  padding: 12px;
+  font-size: 16px;
+  border: 2px solid #dfe6e9;
+  border-radius: 8px;
+  outline: none; /* removes the default black border */
+  background: white;
+  transition: 0.3s; /* makes changes smooth instead of sudden */
+}
+
+.search-bar input {
+  flex: 1;
+}
+
+/* When the user clicks inside the box, show a coloured border and glow */
+.search-bar input:focus,
+.search-bar select:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 8px rgba(102, 126, 234, 0.5);
+}
+
+/* ---------- Stats ---------- */
+.stats {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  padding-top: 20px;
+
+}
+
+/* Each stat looks like a small white pill */
+.stats p {
+  background: white;
+  margin: 0;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: bold;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* ---------- Blog cards ---------- */
+.blog-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+/* Hover: card lifts up a little and the shadow gets bigger */
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.card h3 {
+  margin-top: 0;
+  color: #2c3e50;
+}
+
+.card p {
+  margin: 6px 0;
+  color: #636e72;
+}
+
+.card-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+/* ---------- Buttons ---------- */
+button {
+  padding: 9px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #667eea;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Hover: button gets darker, lifts and gets a shadow */
+button:hover {
+  background: #4b5fd0;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+/* Active = the moment the button is pressed down */
+button:active {
+  transform: translateY(0);
+}
+
+.delete-btn {
+  background: #ff6b6b; /* red for delete */
+}
+
+.delete-btn:hover {
+  background: #e84343;
+}
+
+/* ---------- Message ("No blogs found.") ---------- */
+.message {
+  text-align: center;
+  color: gray;
+  font-size: 18px;
+  margin-top: 30px;
+}
+
+/* ---------- Responsive (phones) ---------- */
+@media (max-width: 600px) {
+  .search-bar {
+    flex-direction: column;
+  }
+}
+
+/* ---------- Add blog form (Question 2) ---------- */
+.add-form {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+
+.add-form input,
+.add-form select {
+  padding: 10px;
+  border: 2px solid #dfe6e9;
+  border-radius: 6px;
+}
+
+/* ---------- Error message (Question 2) ---------- */
+.error {
+  color: #e74c3c;
+  font-weight: bold;
+}
